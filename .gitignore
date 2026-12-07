@@ -1,0 +1,20 @@
+# 建置產物與暫存檔
+build/
+.build/
+*.app/
+*.dSYM/
+*.swp
+*.swo
+*~
+
+# macOS 系統檔
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# 編輯器與開發工具設定
+.vscode/
+.idea/
+*.xcworkspace/
+.swiftpm/
